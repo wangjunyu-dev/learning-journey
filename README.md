@@ -131,7 +131,7 @@ flowchart LR
 | qt-csv-viewer | 2026.05 | C++ · Qt6 · CMake | 私有 |
 | archive-digital-twin | 2026.06–12 | Python · 数据采集 | 私有 |
 
-私有仓是原始存档（含学号、实验报告、他人相关数据），按需再挑出来公开。
+私有仓是原始存档（含学号、实验报告、他人相关数据），按需再挑出来公开。**这些私有项目的技术与思路说明在 [private-projects.md](private-projects.md)**——代码不公开，事情说清楚。
 
 ## 关于这份轨迹的真实性
 
@@ -142,3 +142,4 @@ flowchart LR
 ---
 
 <p align="center"><sub>从 printf 到 RAG，18 个月。</sub></p>
+
