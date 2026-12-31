@@ -130,9 +130,10 @@ flowchart LR
 | coursework-c | 2025.10–2026.05 | C · Visual Studio | 私有 |
 | coursework-java | 2026.09–12 | Java · Swing | 私有 |
 | [qt-csv-viewer](https://github.com/wangjunyu-dev/qt-csv-viewer) | 2026.05 | C++ · Qt6 · CMake | 公开 |
-| [archive-digital-twin](https://github.com/wangjunyu-dev/archive-digital-twin) | 2026.06–12 | Python · 数据采集 | 公开 |
+| archive-digital-twin | 2026.06–12 | Python · 数据采集 | 私有 |
+| cxcy-beta-checklist | 2026.12 | 静态 HTML · 内测分工 | 私有 |
 
-原来设私有的 qt-csv-viewer、四期原型、数字分身代码层，脱敏后已经陆续公开；`coursework-*` 三仓仍是私有（含学号、实验报告原件）。**这些私有项目的技术与思路说明在 [private-projects.md](private-projects.md)**——代码不公开，事情说清楚。
+原来设私有的 qt-csv-viewer、四期原型脱敏后公开；数字分身的原始档案仓、内测清单和 `coursework-*` 三仓仍是私有（含学号、个人信息、他人数据）。**这些私有项目的技术与思路说明在 [private-projects.md](private-projects.md)**——代码不公开，事情说清楚。
 
 ## 关于这份轨迹的真实性
 
