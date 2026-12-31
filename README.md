@@ -4,7 +4,7 @@
   <img alt="period" src="https://img.shields.io/badge/2025.09%20%E2%86%92%202026.12-18%20months-1f6feb?style=flat-square">
   <img alt="stages" src="https://img.shields.io/badge/%E9%98%B6%E6%AE%B5-6-2ea043?style=flat-square">
   <img alt="repos" src="https://img.shields.io/badge/%E4%BB%93%E5%BA%93-11-8957e5?style=flat-square">
-  <img alt="school" src="https://img.shields.io/badge/%E8%B1%AB%E7%AB%A0%E5%B8%88%E8%8C%83%E5%AD%A6%E9%99%A2-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%202025%E7%BA%A7-f0883e?style=flat-square">
+  <img alt="school" src="https://img.shields.io/badge/%E6%9F%90%E9%AB%98%E6%A0%A1-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%202025%E7%BA%A7-f0883e?style=flat-square">
 </p>
 
 这里放的不是"作品集"，是**轨迹**：一年半里我换过五次技术栈，每一次都是被上一个项目里具体的痛点逼出来的，不是跟着教程走的。
